@@ -1,0 +1,16 @@
+------Instruction to run the project----- 
+1. Create a virtual environment or open the folder in pycharm directly. Preferred pycharm. 
+2. In order to install all the dependencies run 
+    pip install -r requirements.txt 
+    in the terminal.
+3. Run the command 
+    streamlit run test2.py 
+   
+This will initialize the streamlit and open the browser.
+Input on the available drop down parameters:
+	Start City (district name)
+	Goal City (district name)
+	Choose an option (Tags)
+Click on "Find Optimal Route" button.
+Select presented tabs to navigate.
+Select recommendable places to view each detour.
